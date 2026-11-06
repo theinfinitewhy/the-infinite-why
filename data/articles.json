@@ -1,7 +1,49 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-10-14",
+  "updated": "2026-11-06",
   "articles": [
+    {
+      "id": "proof-hope-dividing-the-river",
+      "title": "Dividing the River",
+      "slug": "dividing-the-river",
+      "series": "proof-of-hope",
+      "seriesLabel": "Proof of Hope",
+      "url": "articles/proof-of-hope/dividing-the-river.html",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Whanganui_River.jpg",
+      "imageAlt": "Whanganui River winding through forested green hills on New Zealand’s North Island, photographed by James Shook in 2005.",
+      "description": "A river became a legal person. Its headwaters are still diverted for electricity. What did recognition change?",
+      "topics": [
+        "Environment",
+        "Human Rights",
+        "History",
+        "People"
+      ],
+      "published": "2026-11-06",
+      "featured": false,
+      "homeOrder": 0,
+      "status": "published"
+    },
+    {
+      "id": "footnotes-the-middle-line",
+      "title": "The Middle Line",
+      "slug": "the-middle-line",
+      "series": "footnotes",
+      "seriesLabel": "The Footnotes",
+      "url": "articles/footnotes/the-middle-line.html",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Whanganui_River.jpg",
+      "imageAlt": "Whanganui River winding through forested green hills on New Zealand’s North Island, photographed by James Shook in 2005.",
+      "description": "The petitions, fisheries, court decisions, Titi Tihu’s waiata and primary records behind Dividing the River.",
+      "topics": [
+        "Environment",
+        "Human Rights",
+        "History",
+        "People"
+      ],
+      "published": "2026-11-06",
+      "featured": false,
+      "homeOrder": 0,
+      "status": "published"
+    },
     {
       "id": "proof-hope-afi-women",
       "title": "The women who decided the forest was theirs to defend",

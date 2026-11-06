@@ -268,7 +268,9 @@ h3 {
 }
 
 .story-card p:last-child {
-    margin-top: auto;
+    /* Keep each summary immediately below its title rather than pinned
+       to the bottom of the tallest card in a three-column row. */
+    margin-top: 0;
     color: var(--text-muted);
 }
 
