@@ -1,7 +1,27 @@
 {
   "schemaVersion": 1,
-  "updated": "2026-11-06",
+  "updated": "2026-12-05",
   "articles": [
+    {
+      "id": "footnotes-gaslit-the-unglamorous-work-of-resistance",
+      "title": "Gaslit: The Unglamorous Work of Resistance",
+      "slug": "gaslit-the-unglamorous-work-of-resistance",
+      "series": "footnotes",
+      "seriesLabel": "The Footnotes",
+      "url": "articles/footnotes/gaslit-the-unglamorous-work-of-resistance.html",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Pre-production_plastic_pellets_%287656726070%29.jpg",
+      "imageAlt": "Close-up of pale pre-production plastic pellets, also known as nurdles.",
+      "description": "A Texas shrimper, a landmark pollution settlement and a documentary about the patient work of environmental resistance.",
+      "topics": [
+        "Environment",
+        "People",
+        "Human Rights"
+      ],
+      "published": "2026-12-05",
+      "featured": false,
+      "homeOrder": 0,
+      "status": "published"
+    },
     {
       "id": "proof-hope-dividing-the-river",
       "title": "Dividing the River",
