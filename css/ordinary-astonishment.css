@@ -333,3 +333,10 @@ body.ordinary-astonishment-article
         height: 410px;
     }
 }
+
+/* Editorial refresh: generous spacing instead of decorative rules. */
+.ordinary-astonishment-article .oa-word-experiment,
+.ordinary-astonishment-article .oa-closing-door,
+.ordinary-astonishment-article .oa-noticing-closing,
+.ordinary-astonishment-article .oa-sources li,
+.ordinary-astonishment-article .oa-sources li:last-child { border: 0; }

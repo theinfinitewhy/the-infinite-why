@@ -29,3 +29,6 @@
  .river-article .research-table tr:nth-child(even) td { background:transparent; }
  .river-article .research-table tr:nth-child(even) td:first-child { background:#f5f0e6; }
 }
+
+/* Editorial refresh: generous spacing instead of decorative rules. */
+.river-article .article-body > h2, .river-article .companion-return { border-top: 0; padding-top: 0; }

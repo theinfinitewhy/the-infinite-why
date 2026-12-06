@@ -109,3 +109,6 @@
         gap: 0.45rem;
     }
 }
+
+/* Editorial refresh: generous spacing instead of decorative rules. */
+.ordinary-astonishment-article .oa-audio { border: 0; }

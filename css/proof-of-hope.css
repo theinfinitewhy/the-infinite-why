@@ -182,3 +182,8 @@
     }
 }
 
+/* Editorial refresh: generous spacing instead of decorative rules. */
+.proof-of-hope-article .story-links,
+.proof-of-hope-article .article-references,
+.proof-of-hope-article .article-references li,
+.proof-of-hope-article .article-references li:last-child { border: 0; }

@@ -11,3 +11,10 @@
 .original-card .river-image { object-fit:cover; }
 .original-intro { max-width:700px;color:#625e55;margin:-10px 0 30px; }
 @media (max-width:740px) {.original-card+.original-card{margin-top:36px;} .original-card img {height:auto; aspect-ratio:16/10;}}
+
+/* Editorial refresh: generous spacing instead of decorative rules. */
+.hero, .feature-frame, .original, .card, .original-card, .original-card + .original-card, .demo-strip { border: 0; }
+.hero-note { border-left: 0; padding-left: 0; }
+.card, .original-card { padding-top: 0; }
+.original-card + .original-card { margin-top: 48px; padding-top: 0; }
+@media (max-width:740px) { .original-card + .original-card { margin-top: 42px; } }

@@ -15,3 +15,17 @@
 .first-work{background:#0c1a1e}.first-work h2{font-size:clamp(2rem,4vw,3.55rem);max-width:780px}.standfirst{font-family:Georgia,'Times New Roman',serif;color:#c8d0d1;font-size:clamp(1.05rem,1.6vw,1.18rem)}.coming{margin-top:30px;text-transform:uppercase;letter-spacing:.22em;font-size:.68rem;color:#e6b083}
 .voices-footer{display:flex;justify-content:space-between;gap:30px;padding:30px var(--pad);border-top:1px solid var(--line);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:#9caaad}.voices-footer p{margin:0}
 @media(max-width:720px){.voices-nav{padding:15px 20px}.voices-hero{min-height:0}.hero-art{width:100%;height:auto}.voices-intro,.first-work{padding:58px 24px}.forms{padding:0 24px}.forms-grid{grid-template-columns:1fr}.forms article,.forms article:first-child{border-left:0;border-right:0;border-bottom:1px solid var(--line);padding:38px 0;min-height:auto}.forms article:last-child{border-bottom:0}.voices-footer{flex-direction:column;padding:28px 24px}}
+
+/* Editorial refresh: generous spacing instead of decorative rules. */
+.voices-header, .forms, .forms article, .forms article:first-child, .forms article:last-child, .voices-footer { border: 0; }
+.voices-hero { background: var(--ink); }
+.voices-hero::after { height: clamp(28px, 5vw, 90px); }
+.voices-intro { padding-top: clamp(40px, 5vw, 76px); }
+.forms-grid { gap: clamp(24px, 4vw, 64px); }
+.forms article { padding: 36px 0 56px; min-height: 0; }
+@media(max-width:720px) {
+  .forms-grid { gap: 24px; }
+  .forms article, .forms article:first-child { padding: 12px 0; }
+  .forms { padding-bottom: 48px; }
+  .voices-intro { padding-top: 40px; }
+}

@@ -33,3 +33,6 @@
     border-bottom: 1px solid var(--gold);
     font-weight: 700;
 }
+
+/* Editorial refresh: generous spacing instead of decorative rules. */
+.series-archive-header { border-bottom: 0; }

@@ -68,3 +68,6 @@
         font-size: 1.45rem !important;
     }
 }
+
+/* Editorial refresh: generous spacing instead of decorative rules. */
+.footnotes-entry, .footnotes-reading { border-top: 0; padding-top: 0; }

@@ -1949,3 +1949,13 @@ button:focus-visible {
 .voices-portal-link { display: inline-block; margin-top: 20px; padding-bottom: 4px; border-bottom: 1px solid #d98443; font-weight: 700; }
 .voices-portal-link:hover, .voices-portal-link:focus-visible { color: #efad75; }
 @media (max-width:700px) { .voices-portal { min-height: 460px; } .voices-portal-inner { padding-block: 52px; } .voices-portal h2 { font-size: clamp(2.5rem, 13vw, 3.8rem); } }
+
+/* Editorial refresh: generous spacing instead of decorative rules. */
+.brand-header, .featured-story { border: 0; }
+.story-card { border-top: 0; padding-top: 0; }
+.story-grid { row-gap: clamp(32px, 4vw, 56px); }
+.article-reflection { border: 0; }
+.article-sources, .article-credits, .about-signature { border-top: 0; }
+.evidence-strip, .evidence-source { border: 0; }
+.evidence-stat, .evidence-stat:first-child, .evidence-stat:last-child { border: 0; }
+@media (max-width: 700px) { .navigation-links a { border-bottom: 0; } }
